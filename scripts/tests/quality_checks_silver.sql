@@ -1,6 +1,6 @@
 /*
 ================================================================================================================
-Quality Checks
+-- Data Quality Checks
 ================================================================================================================
 Script Purpose:
   This script performs various quality checks for data consistency, accuracy, and standardization across the 'silver' schemas. It includes checks for:
@@ -15,10 +15,6 @@ Usage Notes
   - Investigate and resolve any siscrepancies found during the checks.
 ================================================================================================================
 */
-  
--- ============================================
--- Data Quality Checks
--- ============================================
   
 -- ============================================
 -- Table: silver.crm_cust_info
@@ -156,7 +152,7 @@ SELECT DISTINCT(maintenance)
 FROM silver.erp_px_cat_g1v2
   
 -- ============================================
--- END OF CUSTOMER DATA QUALITY CHECKS
+-- End Of Customer Data Quality Checks
 -- ============================================
 
 
